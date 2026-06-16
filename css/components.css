@@ -1,0 +1,186 @@
+.btn {
+    padding: 12px 25px;
+    border-radius: 30px;
+    background: var(--primary);
+    color: white;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+.btn:hover {
+    background: var(--accent);
+    transform: translateY(-3px);
+}
+
+.btn-secondary {
+    background: var(--secondary);
+    color: var(--dark);
+}
+
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.filter-btn {
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 25px;
+    background: var(--secondary);
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: var(--primary);
+    color: white;
+}
+
+.menu-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+.menu-card {
+    width: 260px;
+    background: var(--white);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-10px);
+}
+
+.menu-card img {
+    height: 180px;
+    object-fit: cover;
+}
+
+.menu-card h3,
+.menu-card p,
+.menu-card span {
+    padding: 0 20px;
+}
+
+.menu-card h3 {
+    margin-top: 15px;
+}
+
+.menu-card span {
+    display: block;
+    margin: 20px;
+    color: var(--primary);
+    font-weight: 600;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+th {
+    background: var(--primary);
+    color: white;
+}
+
+th,
+td {
+    padding: 15px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.gallery img {
+    height: 250px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+.testimoni-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+.testimoni-card {
+    flex: 1 1 300px;
+    max-width: 350px;
+
+    background: var(--white);
+    padding: 25px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.testimoni-card h4 {
+    margin-top: 15px;
+    color: var(--primary);
+}
+
+form {
+    max-width: 700px;
+    margin: auto;
+
+    display: grid;
+    gap: 20px;
+}
+
+input,
+select,
+textarea {
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: var(--radius);
+    font-family: inherit;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#backToTop {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+
+    width: 50px;
+    height: 50px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: var(--primary);
+    color: white;
+
+    cursor: pointer;
+
+    display: none;
+
+    box-shadow: var(--shadow);
+}

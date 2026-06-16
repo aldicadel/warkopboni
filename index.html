@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warung Kopi Boni</title>
+
+    <link rel="icon" type="image/png" href="images/logo1.jpg">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <button id="backToTop">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <i class="fa-solid fa-mug-hot"></i>
+                <span>Warung Kopi Boni</span>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#galeri">Galeri</a></li>
+                <li><a href="#testimoni">Testimoni</a></li>
+                <li><a href="#reservasi">Reservasi</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="darkModeToggle">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="beranda" class="hero">
+
+            <div class="hero-text" data-aos="fade-right">
+                <h1>Tempat Ngopi Favorit dengan Suasana yang Hangat</h1>
+
+                <p>
+                    Nikmati cita rasa kopi terbaik sambil bersantai bersama
+                    keluarga dan sahabat di Warung Kopi Boni.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn">Lihat Menu</a>
+                    <a href="#reservasi" class="btn btn-secondary">
+                        Reservasi Sekarang
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-image" data-aos="fade-left">
+                <img src="images/hero.png" alt="Warung Kopi">
+            </div>
+
+        </section>
+
+        <section id="tentang" data-aos="fade-up">
+
+            <h2>Tentang Kami</h2>
+
+            <article>
+                <p>
+                    Warung Kopi Boni adalah tempat berkumpul yang menghadirkan
+                    berbagai pilihan kopi berkualitas dengan suasana hangat
+                    dan nyaman.
+                </p>
+
+                <p>
+                    Kami percaya bahwa secangkir kopi mampu menciptakan
+                    cerita dan kebersamaan yang berkesan.
+                </p>
+            </article>
+
+        </section>
+
+        <section id="fasilitas" data-aos="fade-up">
+
+            <h2>Fasilitas</h2>
+
+            <ul>
+                <li>WiFi Gratis</li>
+                <li>Area Indoor dan Outdoor</li>
+                <li>Live Music Akhir Pekan</li>
+                <li>Stop Kontak di Setiap Meja</li>
+                <li>Area Parkir Luas</li>
+            </ul>
+
+            <h3>Alasan Pelanggan Memilih Kami</h3>
+
+            <ol>
+                <li>Suasana nyaman</li>
+                <li>Harga terjangkau</li>
+                <li>Kopi berkualitas</li>
+                <li>Pelayanan ramah</li>
+            </ol>
+
+        </section>
+
+        <!-- MENU -->
+        <section id="menu">
+
+            <h2 data-aos="fade-up">Menu Unggulan</h2>
+
+            <div class="filter-buttons" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">
+                    Semua
+                </button>
+
+                <button class="filter-btn" data-filter="kopi">
+                    Kopi
+                </button>
+
+                <button class="filter-btn" data-filter="teh">
+                    Teh
+                </button>
+
+                <button class="filter-btn" data-filter="makanan">
+                    makanan
+                </button>
+            </div>
+
+            <div class="menu-container">
+
+                <article class="menu-card" data-category="kopi">
+                    <img src="images/menu1.png" alt="Kopi butter">
+                    <h3>Kopi D</h3>
+                    <p>Perpaduan kopi dan butter dalam secangkir gelas</p>
+                    <span>Rp15.000</span>
+                </article>
+
+                <article class="menu-card" data-category="teh">
+                    <img src="images/menu2.png" alt="teh tarik">
+                    <h3>Teh Tarik</h3>
+                    <p>Minuman andalan pelanggan boni</p>
+                    <span>Rp18.000</span>
+                </article>
+
+                <article class="menu-card" data-category="makanan">
+                    <img src="images/menu3.png" alt="snack">
+                    <h3>snack</h3>
+                    <p>pelengkap untuk nongkrong.</p>
+                    <span>Rp18.000</span>
+                </article>
+
+                <article class="menu-card" data-category="makanan">
+                    <img src="images/menu4.jpeg" alt="rice bowl">
+                    <h3>Nasi Uduk</h3>
+                    <p>Menu andalan di warung kopi boni.</p>
+                    <span>Rp20.000</span>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section data-aos="fade-up">
+
+            <h2>Daftar Harga Menu</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Menu</th>
+                        <th>Kategori</th>
+                        <th>Harga</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Kopi Butter</td>
+                        <td>Kopi</td>
+                        <td>Rp20.000</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>Teh Tarik</td>
+                        <td>Teh</td>
+                        <td>R18.000</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>Snack</td>
+                        <td>makanan</td>
+                        <td>Rp12.000</td>
+                    </tr>
+
+                    <tr>
+                        <td>4</td>
+                        <td>nasi uduk</td>
+                        <td>makanan</td>
+                        <td>Rp18.000</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <!-- GALERI -->
+        <section id="galeri">
+
+            <h2 data-aos="fade-up">Galeri</h2>
+
+            <div class="gallery">
+
+                <img src="images/galeri1.png" alt="">
+                <img src="images/galeri2.png" alt="">
+                <img src="images/galeri3.png" alt="">
+                <img src="images/galeri4.png" alt="">
+                <img src="images/galeri5.png" alt="">
+                <img src="images/galeri6.png" alt="">
+                <img src="images/galeri7.png" alt="">
+                <img src="images/galeri8.png" alt="">
+
+            </div>
+
+        </section>
+
+        <section id="testimoni">
+
+            <h2 data-aos="fade-up">Testimoni</h2>
+
+            <div class="testimoni-container">
+
+                <article class="testimoni-card">
+                    <p>"Tempatnya nyaman dan kopinya enak!"</p>
+                    <h4>- Aldi</h4>
+                </article>
+
+                <article class="testimoni-card">
+                    <p>"Cocok untuk nongkrong dan bekerja."</p>
+                    <h4>- Rinis</h4>
+                </article>
+
+                <article class="testimoni-card">
+                    <p>"Pelayanannya ramah dan cepat."</p>
+                    <h4>- Nadia</h4>
+                </article>
+
+                <article class="testimoni-card">
+                    <p>"Enak banget untuk nongkrong sampai malam."</p>
+                    <h4>- rehan</h4>
+                </article>
+
+                <article class="testimoni-card">
+                    <p>"WIFI nya kenceng, enak untuk ngegame."</p>
+                    <h4>- Wildan</h4>
+                </article>
+
+                <article class="testimoni-card">
+                    <p>"waitersnya ganteng ganteng."</p>
+                    <h4>- Suci</h4>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section id="reservasi">
+
+            <h2 data-aos="fade-up">Reservasi</h2>
+
+            <form id="reservationForm">
+
+                <input type="text" id="nama" placeholder="Nama Lengkap" required>
+
+                <input type="tel" id="whatsapp" placeholder="Nomor WhatsApp" required>
+
+                <input type="number" id="jumlah" placeholder="Jumlah Pengunjung" required>
+
+                <input type="date" id="tanggal" required>
+
+                <select id="area" required>
+                    <option value="">Pilih Area</option>
+                    <option>Indoor</option>
+                    <option>Outdoor</option>
+                </select>
+
+                <textarea id="pesan" placeholder="Pesan Tambahan"></textarea>
+
+                <button type="submit" class="btn">
+                    Kirim Reservasi
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer id="kontak">
+
+        <h3>Warung Kopi Boni</h3>
+
+        <p>Jl. chairail anwar</p>
+        <p>WhatsApp: 0812-3456-7890</p>
+        <p>Jam Operasional: 07.00 - 22.00 WIB</p>
+
+        <div class="socials">
+            <a href="https://www.instagram.com/kedaikopiboni/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="https://www.facebook.com/username_fb" target="_blank">
+                <i class="fa-brands fa-facebook"></i>
+            </a>
+
+            <a href="https://www.tiktok.com/@kedaikopi.boni?is_from_webapp=1&sender_device=pc" target="_blank">
+                <i class="fa-brands fa-tiktok"></i>
+            </a>
+        </div>
+
+        <p>&copy; 2026 Warung Kopi Boni. All Rights Reserved.</p>
+
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script src="js/navigation.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/reservation.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
